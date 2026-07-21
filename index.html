@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Tor-Wor Nana Sieh K. Eugene — Computer Scientist and Commercial & Event Photographer.">
+    <title>Tor-Wor Nana Sieh K. Eugene — Computer Scientist | Photographer</title>
+    
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons via CDN for clean UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="site-wrapper">
+
+        <!-- ===== HEADER & NAVIGATION ===== -->
+        <header class="header-nav">
+            <a href="#" class="brand">
+                <div class="brand-logo">TW</div>
+                <div class="brand-info">
+                    <span class="brand-name">T.W. Nana Sieh K. Eugene</span>
+                    <span class="brand-title">Computer Scientist • Photographer</span>
+                </div>
+            </a>
+
+            <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#showcase" class="nav-link">Showcase</a></li>
+
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <a href="https://github.com/Yesu-Christo" target="_blank" rel="noopener noreferrer" class="btn btn-github btn-sm">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </li>
+            </ul>
+        </header>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero-section">
+            <div class="hero-grid">
+                
+                <!-- Left Hero Content -->
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        Available for Software & Creative Projects
+                    </div>
+
+                    <h1 class="hero-title">
+                        Building Digital Solutions & <span class="gradient-text">Capturing Visual Art</span>.
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        I am a <strong>Computer Scientist</strong> passionate about building responsive, modern software, and a <strong>Photographer</strong> delivering studio &amp; event imagery with a creative eye.
+                    </p>
+
+                    <div class="discipline-badges">
+                        <span class="badge badge-cs"><i class="fa-solid fa-code"></i> Computer Science</span>
+                        <span class="badge badge-photo"><i class="fa-solid fa-camera"></i> Photography</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#showcase" class="btn btn-primary">
+                            Explore Showcase <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="https://github.com/Yesu-Christo" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                            <i class="fa-brands fa-github"></i> Yesu-Christo
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            Hire Me / Get in Touch
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Hero Profile Frame featuring NANA 2.jpg -->
+                <div class="hero-profile-container">
+                    <div class="profile-card">
+                        <div class="profile-img-wrapper">
+                            <img src="NANA 2.jpg" alt="Tor-Wor Nana Sieh K. Eugene" class="profile-img">
+                            
+                            <div class="floating-tag floating-tag-top">
+                                <i class="fa-solid fa-laptop-code" style="color: var(--accent-cs);"></i>
+                                <span>Software Dev</span>
+                            </div>
+
+                            <div class="floating-tag floating-tag-bottom">
+                                <i class="fa-solid fa-camera" style="color: var(--accent-photo);"></i>
+                                <span>Photographer</span>
+                            </div>
+                        </div>
+
+                        <div class="profile-stats">
+                            <div class="stat-box">
+                                <div class="number">5+</div>
+                                <div class="label">Years Dev</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="number">100+</div>
+                                <div class="label">Events Shot</div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== MULTI-DISCIPLINE SHOWCASE ===== -->
+        <section id="showcase">
+            <div class="section-header">
+                <h2 class="section-title">Portfolio Showcase</h2>
+                <p class="section-desc">Filter through my software engineering projects and photography gallery.</p>
+            </div>
+
+            <!-- Tab Switcher -->
+            <div class="tab-filter-container">
+                <button class="tab-btn active" data-filter="all">
+                    <i class="fa-solid fa-layer-group"></i> All Work
+                </button>
+                <button class="tab-btn" data-filter="cs">
+                    <i class="fa-solid fa-code" style="color: var(--accent-cs);"></i> Computer Science
+                </button>
+                <button class="tab-btn" data-filter="photo">
+                    <i class="fa-solid fa-camera" style="color: var(--accent-photo);"></i> Photography
+                </button>
+
+            </div>
+
+            <!-- Grid Items -->
+            <div class="showcase-grid" id="showcaseGrid">
+
+                <!-- Item 1: CS Project -->
+                <article class="card card-cs showcase-item" data-category="cs">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Web App Development">
+                    </div>
+                    <span class="card-badge" style="background: rgba(6, 182, 212, 0.15); color: var(--accent-cs);">Computer Science</span>
+                    <h3 class="card-title">Responsive Web Dashboard</h3>
+                    <p class="card-desc">Modern web dashboard with dynamic data visualization, CSS Grid layouts, and custom JavaScript state management.</p>
+                    <div class="card-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">Vanilla CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/Yesu-Christo" target="_blank" class="nav-link" style="padding: 0;">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                        <span class="tag">Live Demo</span>
+                    </div>
+                </article>
+
+                <!-- Item 2: Photography -->
+                <article class="card card-photo showcase-item photo-item" data-category="photo" data-fullimg="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200&auto=format&fit=crop" data-caption="Studio & Event Photography by Nana Sieh Eugene">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800&auto=format&fit=crop" alt="Studio Portrait photography">
+                        <div class="photo-overlay">
+                            <div>
+                                <i class="fa-solid fa-expand" style="font-size: 1.2rem; color: #fff;"></i>
+                                <p style="font-size: 0.85rem; color: #cbd5e1; margin-top: 4px;">Click to Expand Photo</p>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="card-badge" style="background: rgba(168, 85, 247, 0.15); color: var(--accent-photo);">Photography</span>
+                    <h3 class="card-title">Commercial & Studio Portraiture</h3>
+                    <p class="card-desc">High-resolution commercial photography, event lighting, and creative studio portrait sessions.</p>
+                    <div class="card-tags">
+                        <span class="tag">Studio Lighting</span>
+                        <span class="tag">Event Coverage</span>
+                        <span class="tag">Color Grading</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="nav-link" style="padding: 0; cursor: pointer; color: var(--accent-photo);">
+                            <i class="fa-solid fa-eye"></i> View Image
+                        </span>
+                    </div>
+                </article>
+
+
+
+                <!-- Item 4: CS Project -->
+                <article class="card card-cs showcase-item" data-category="cs">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" alt="Software Architecture">
+                    </div>
+                    <span class="card-badge" style="background: rgba(6, 182, 212, 0.15); color: var(--accent-cs);">Computer Science</span>
+                    <h3 class="card-title">UI Design System & Tokens</h3>
+                    <p class="card-desc">Reusable design token library with dark-mode optimized colors, custom typography scales, and modular layout rules.</p>
+                    <div class="card-tags">
+                        <span class="tag">CSS Architecture</span>
+                        <span class="tag">UI/UX</span>
+                        <span class="tag">Component Design</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/Yesu-Christo" target="_blank" class="nav-link" style="padding: 0;">
+                            <i class="fa-brands fa-github"></i> Yesu-Christo Code
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Item 5: Photography -->
+                <article class="card card-photo showcase-item photo-item" data-category="photo" data-fullimg="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop" data-caption="Event & Visual Arts Photography by Eugene Nana Sieh">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800&auto=format&fit=crop" alt="Outdoor Event photography">
+                        <div class="photo-overlay">
+                            <div>
+                                <i class="fa-solid fa-expand" style="font-size: 1.2rem; color: #fff;"></i>
+                                <p style="font-size: 0.85rem; color: #cbd5e1; margin-top: 4px;">Click to Expand Photo</p>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="card-badge" style="background: rgba(168, 85, 247, 0.15); color: var(--accent-photo);">Photography</span>
+                    <h3 class="card-title">Live Event Photography</h3>
+                    <p class="card-desc">Capturing dynamic moments at corporate events, church concerts, weddings, and live stage performances.</p>
+                    <div class="card-tags">
+                        <span class="tag">Live Action</span>
+                        <span class="tag">Stage Lighting</span>
+                        <span class="tag">Photojournalism</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="nav-link" style="padding: 0; cursor: pointer; color: var(--accent-photo);">
+                            <i class="fa-solid fa-eye"></i> View Image
+                        </span>
+                    </div>
+                </article>
+
+
+
+            </div>
+        </section>
+
+
+
+        <!-- ===== SKILLS MATRIX ===== -->
+        <section id="skills">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technical Competencies</h2>
+                <p class="section-desc">A comprehensive breakdown of technical and artistic proficiencies across both fields.</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- CS Skills -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon skill-icon-cs">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div>
+                            <h3 style="font-family: var(--font-heading); font-size: 1.15rem;">Computer Science</h3>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Software & Web Engineering</span>
+                        </div>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <span class="skill-name">HTML5 & CSS Grid/Flexbox</span>
+                            <span class="skill-level">Expert</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">JavaScript (ES6+)</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Git & Version Control</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Algorithms & Data Structures</span>
+                            <span class="skill-level">Intermediate</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Responsive UI/UX Systems</span>
+                            <span class="skill-level">Expert</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Photography Skills -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon skill-icon-photo">
+                            <i class="fa-solid fa-camera-retro"></i>
+                        </div>
+                        <div>
+                            <h3 style="font-family: var(--font-heading); font-size: 1.15rem;">Photography</h3>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Commercial & Studio Arts</span>
+                        </div>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <span class="skill-name">Studio Portrait Lighting</span>
+                            <span class="skill-level">Expert</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Event Photography</span>
+                            <span class="skill-level">Expert</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Lightroom & Color Grading</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Photoshop Image Retouching</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li class="skill-item">
+                            <span class="skill-name">Commercial Product Shots</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-desc">Have a software project or photo shoot inquiry? Send a message.</p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Contact Form Card -->
+                <div class="contact-card">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="e.g. alex@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" class="form-label">Inquiry Area</label>
+                            <select id="service" name="service" class="form-input" style="background-color: rgba(14, 20, 36, 0.9);">
+                                <option value="cs">Software Development / Web Engineering</option>
+                                <option value="photo">Commercial / Studio Photography</option>
+
+                                <option value="general">General Collaboration</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project or inquiry..." required></textarea>
+                        </div>
+
+                        <div style="display: flex; gap: 12px; align-items: center;">
+                            <button type="submit" class="btn btn-primary">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <button type="button" id="clearBtn" class="btn btn-outline">Clear</button>
+                        </div>
+
+                        <div id="formMsg" class="form-message"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Details Card -->
+                <div class="contact-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 8px;">Let's Connect</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">
+                            I am open for remote web development projects and commercial photography bookings.
+                        </p>
+
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Email Direct</span>
+                                    <a href="mailto:eugenenanaquophy7@gmail.com" style="color: var(--text-main); font-weight: 600; text-decoration: none;">
+                                        eugenenanaquophy7@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i class="fa-brands fa-github"></i>
+                                </div>
+                                <div>
+                                    <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">GitHub Profile</span>
+                                    <a href="https://github.com/Yesu-Christo" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cs); font-weight: 600; text-decoration: none;">
+                                        github.com/Yesu-Christo
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Availability</span>
+                                    <span style="color: var(--text-main); font-weight: 600;">Worldwide Remote & On-Site</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+                        <span style="font-size: 0.85rem; color: var(--text-muted); display: block; margin-bottom: 10px;">Follow & Connect</span>
+                        <div class="social-links-grid">
+                            <a href="https://github.com/Yesu-Christo" target="_blank" class="btn btn-github btn-sm" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="mailto:eugenenanaquophy7@gmail.com" class="btn btn-outline btn-sm" aria-label="Email">
+                                <i class="fa-solid fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LIGHTBOX OVERLAY MODAL FOR PHOTOGRAPHY ===== -->
+        <div id="lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Photo Preview">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+            <div class="lightbox-content">
+                <img src="" alt="Full Preview Image" id="lightboxImg" class="lightbox-img">
+                <div id="lightboxCaption" class="lightbox-caption"></div>
+            </div>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <footer>
+            <div class="footer-content">
+                <div>
+                    © <span id="year"></span> <strong>Tor-Wor Nana Sieh K. Eugene</strong> — All Rights Reserved.
+                </div>
+                <div style="font-size: 0.8rem; color: var(--text-subtle);">
+                    Computer Scientist • Photographer
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Link External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
